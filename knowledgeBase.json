@@ -1,0 +1,559 @@
+[
+  {
+    "id": "org_intro",
+    "category": "about",
+    "keywords": [
+      "about",
+      "dnyanganga",
+      "institute",
+      "what",
+      "who",
+      "education",
+      "provide"
+    ],
+    "text": "Dnyanganga Education provides academic guidance and mock board exam preparation for students to help them achieve success in their studies.",
+    "short_answer": "Dnyanganga Education offers academic guidance and mock board exam prep for student success."
+  },
+  {
+    "id": "org_focus",
+    "category": "about",
+    "keywords": [
+      "focus",
+      "board exam",
+      "mock test",
+      "preparation",
+      "structured",
+      "expert"
+    ],
+    "text": "The institute focuses on helping students prepare for board exams through structured mock tests and expert guidance.",
+    "short_answer": "We help students prepare for board exams via structured mock tests and expert guidance."
+  },
+  {
+    "id": "org_target_students",
+    "category": "students",
+    "keywords": [
+      "10th",
+      "12th",
+      "standard",
+      "students",
+      "board",
+      "class",
+      "target",
+      "who can join"
+    ],
+    "text": "The programs are designed for students of 10th and 12th standards preparing for board examinations.",
+    "short_answer": "Programs are for 10th and 12th standard students preparing for board exams."
+  },
+  {
+    "id": "org_vision",
+    "category": "vision",
+    "keywords": [
+      "vision",
+      "goal",
+      "aim",
+      "leader",
+      "innovative",
+      "quality",
+      "transform"
+    ],
+    "text": "The vision is to transform lives through innovative and high-quality education and to become a leader in the education sector.",
+    "short_answer": "Our vision is to transform lives through quality education and become a leader in the education sector."
+  },
+  {
+    "id": "org_mission",
+    "category": "mission",
+    "keywords": [
+      "mission",
+      "inspire",
+      "learn",
+      "develop",
+      "intellectual",
+      "emotional",
+      "physical"
+    ],
+    "text": "The mission is to inspire students to learn continuously and develop intellectually, physically, and emotionally to succeed in a changing world.",
+    "short_answer": "Our mission is to inspire continuous learning and holistic student development."
+  },
+  {
+    "id": "org_objective",
+    "category": "objective",
+    "keywords": [
+      "objective",
+      "purpose",
+      "spread",
+      "society",
+      "support",
+      "development",
+      "contribute"
+    ],
+    "text": "The objective is to spread education, support society, and contribute to overall student development.",
+    "short_answer": "Our objective is to spread education and support overall student development."
+  },
+  {
+    "id": "courses_general",
+    "category": "courses",
+    "keywords": [
+      "courses",
+      "programs",
+      "offer",
+      "academic",
+      "available",
+      "what courses"
+    ],
+    "text": "The institute offers academic programs and mock board exam preparation courses designed to improve student performance.",
+    "short_answer": "We offer academic programs and mock board exam prep courses to improve student performance."
+  },
+  {
+    "id": "courses_personalized",
+    "category": "courses",
+    "keywords": [
+      "personalized",
+      "scientific",
+      "levels",
+      "structured",
+      "learning",
+      "designed",
+      "custom"
+    ],
+    "text": "Courses are designed and structured scientifically to match different student levels and maximize learning outcomes.",
+    "short_answer": "Courses are scientifically structured to match different student levels."
+  },
+  {
+    "id": "mock_exam_info",
+    "category": "exam",
+    "keywords": [
+      "mock exam",
+      "practice",
+      "evaluate",
+      "test",
+      "performance",
+      "board exam",
+      "before exam"
+    ],
+    "text": "Mock board exams are conducted to help students practice, evaluate performance, and improve before actual board exams.",
+    "short_answer": "Mock board exams help students practice and evaluate performance before actual board exams."
+  },
+  {
+    "id": "achievements_general",
+    "category": "achievements",
+    "keywords": [
+      "achievements",
+      "excellence",
+      "results",
+      "celebrate",
+      "academic",
+      "success",
+      "award"
+    ],
+    "text": "The institute celebrates student achievements and academic excellence through its programs and results.",
+    "short_answer": "We celebrate student achievements and academic excellence."
+  },
+  {
+    "id": "student_success",
+    "category": "results",
+    "keywords": [
+      "success",
+      "thousands",
+      "goals",
+      "achieved",
+      "results",
+      "trained",
+      "students"
+    ],
+    "text": "Thousands of students have achieved their academic goals through the institute's training and mock exam programs.",
+    "short_answer": "Thousands of students have achieved academic goals through our training and mock exam programs."
+  },
+  {
+    "id": "learning_environment",
+    "category": "environment",
+    "keywords": [
+      "environment",
+      "learning",
+      "supportive",
+      "structured",
+      "improve",
+      "performance"
+    ],
+    "text": "The institute provides a structured and supportive learning environment focused on improving student performance.",
+    "short_answer": "We provide a structured and supportive learning environment to improve student performance."
+  },
+  {
+    "id": "teaching_approach",
+    "category": "teaching",
+    "keywords": [
+      "teaching",
+      "approach",
+      "practical",
+      "assessment",
+      "improvement",
+      "method",
+      "how"
+    ],
+    "text": "The teaching approach focuses on practical learning, regular assessments, and continuous improvement.",
+    "short_answer": "Our teaching focuses on practical learning, regular assessments, and continuous improvement."
+  },
+  {
+    "id": "why_choose",
+    "category": "about",
+    "keywords": [
+      "why",
+      "choose",
+      "join",
+      "benefit",
+      "reason",
+      "better",
+      "expert",
+      "improve"
+    ],
+    "text": "Students can join the institute to improve their exam performance through expert guidance, structured courses, and practice exams.",
+    "short_answer": "Join us for expert guidance, structured courses, and practice exams to improve exam performance."
+  },
+  {
+    "id": "events_info",
+    "category": "events",
+    "keywords": [
+      "events",
+      "activities",
+      "conducts",
+      "academic",
+      "seminar",
+      "regular",
+      "program"
+    ],
+    "text": "The institute regularly conducts academic events, mock exams, and activities to support student learning.",
+    "short_answer": "We regularly conduct academic events, mock exams, and activities for student learning."
+  },
+  {
+    "id": "contact_general",
+    "category": "contact",
+    "keywords": [
+      "contact",
+      "reach",
+      "call",
+      "support",
+      "admission",
+      "enquiry",
+      "help",
+      "connect"
+    ],
+    "text": "Students and parents can contact the institute for course details, admissions, and support.",
+    "short_answer": "Contact us for course details, admissions, and support."
+  },
+  {
+    "id": "course_10th_overview",
+    "category": "course",
+    "keywords": [
+      "10th",
+      "package",
+      "course",
+      "options",
+      "9th",
+      "combined",
+      "standard",
+      "class 10"
+    ],
+    "text": "For 10th standard students, Dnyanganga Education offers two packages: 9th+10th combined package and only 10th package.",
+    "short_answer": "10th students can choose: 9th+10th combined package or 10th-only package."
+  },
+  {
+    "id": "course_10th_9_10_fee",
+    "category": "fee",
+    "keywords": [
+      "9th",
+      "10th",
+      "fee",
+      "fees",
+      "cost",
+      "price",
+      "combined",
+      "package",
+      "rupees",
+      "kitni"
+    ],
+    "text": "The fee for the 9th+10th package is ₹6850. Students receive book sets for both 9th and 10th standards.",
+    "short_answer": "9th+10th combined package fee: ₹6850. Includes book sets for both standards."
+  },
+  {
+    "id": "course_10th_only_fee",
+    "category": "fee",
+    "keywords": [
+      "10th",
+      "only",
+      "fee",
+      "fees",
+      "cost",
+      "price",
+      "package",
+      "rupees",
+      "kitni"
+    ],
+    "text": "The fee for the 10th-only package is ₹6850. Students receive book sets for 10th standard.",
+    "short_answer": "10th-only package fee: ₹6850. Includes 10th standard book set."
+  },
+  {
+    "id": "course_12th_overview",
+    "category": "course",
+    "keywords": [
+      "12th",
+      "package",
+      "course",
+      "options",
+      "11th",
+      "combined",
+      "standard",
+      "class 12"
+    ],
+    "text": "For 12th standard students, Dnyanganga Education offers two packages: 11th+12th combined package and only 12th package.",
+    "short_answer": "12th students can choose: 11th+12th combined package or 12th-only package."
+  },
+  {
+    "id": "course_12th_11_12_fee",
+    "category": "fee",
+    "keywords": [
+      "11th",
+      "12th",
+      "fee",
+      "fees",
+      "cost",
+      "price",
+      "combined",
+      "package",
+      "rupees",
+      "kitni"
+    ],
+    "text": "The fee for the 11th+12th package is ₹9850. Students receive book sets for both 11th and 12th standards.",
+    "short_answer": "11th+12th combined package fee: ₹9850. Includes book sets for both standards."
+  },
+  {
+    "id": "course_12th_only_fee",
+    "category": "fee",
+    "keywords": [
+      "12th",
+      "only",
+      "fee",
+      "fees",
+      "cost",
+      "price",
+      "package",
+      "rupees",
+      "kitni"
+    ],
+    "text": "The fee for the 12th-only package is ₹7900. Students receive book sets for 12th standard.",
+    "short_answer": "12th-only package fee: ₹7900. Includes 12th standard book set."
+  },
+  {
+    "id": "mock_exam_description",
+    "category": "exam",
+    "keywords": [
+      "proctored",
+      "physical",
+      "center",
+      "state board",
+      "guidelines",
+      "mock exam",
+      "offline"
+    ],
+    "text": "Proctored mock board exams are conducted for 10th and 12th students following state board guidelines at physical exam centers.",
+    "short_answer": "Proctored mock exams for 10th & 12th students held at physical centers per state board guidelines."
+  },
+  {
+    "id": "subjects_10th",
+    "category": "subjects",
+    "keywords": [
+      "subjects",
+      "10th",
+      "math",
+      "mathematics",
+      "science",
+      "english",
+      "topics",
+      "syllabus"
+    ],
+    "text": "Subjects for 10th standard exams include Mathematics, Science, and English.",
+    "short_answer": "10th exam subjects: Mathematics, Science, and English."
+  },
+  {
+    "id": "subjects_12th",
+    "category": "subjects",
+    "keywords": [
+      "subjects",
+      "12th",
+      "physics",
+      "chemistry",
+      "math",
+      "biology",
+      "mht-cet",
+      "cet",
+      "syllabus"
+    ],
+    "text": "Subjects for 12th standard exams include Physics, Chemistry, Mathematics, Biology, and MHT-CET preparation.",
+    "short_answer": "12th exam subjects: Physics, Chemistry, Mathematics, Biology, and MHT-CET prep."
+  },
+  {
+    "id": "exam_schedule",
+    "category": "exam",
+    "keywords": [
+      "schedule",
+      "when",
+      "date",
+      "december",
+      "january",
+      "hall ticket",
+      "timetable",
+      "exam date"
+    ],
+    "text": "Mock board exams are conducted in December and January. Hall tickets with timetable are provided before the exam.",
+    "short_answer": "Mock exams are in December & January. Hall tickets with timetable are provided beforehand."
+  },
+  {
+    "id": "registration_process",
+    "category": "process",
+    "keywords": [
+      "registration",
+      "enroll",
+      "admission",
+      "counsellor",
+      "join",
+      "sign up",
+      "register",
+      "fees collected"
+    ],
+    "text": "Registration is done through a counsellor by visiting students directly. Initial fees are collected during registration.",
+    "short_answer": "Registration is done via counsellor visit. Initial fees collected at registration."
+  },
+  {
+    "id": "registration_details",
+    "category": "process",
+    "keywords": [
+      "details",
+      "documents",
+      "information",
+      "personal",
+      "educational",
+      "required",
+      "registration form"
+    ],
+    "text": "During registration, students must provide their educational and personal details.",
+    "short_answer": "Students must provide educational and personal details during registration."
+  },
+  {
+    "id": "exam_center_selection",
+    "category": "process",
+    "keywords": [
+      "exam center",
+      "center",
+      "choose",
+      "location",
+      "select",
+      "preferred",
+      "venue"
+    ],
+    "text": "Students can choose their preferred exam center during the registration process.",
+    "short_answer": "Students choose their preferred exam center during registration."
+  },
+  {
+    "id": "book_distribution",
+    "category": "process",
+    "keywords": [
+      "books",
+      "book set",
+      "distribute",
+      "receive",
+      "remaining fees",
+      "collection",
+      "study material"
+    ],
+    "text": "Students receive their book set from the counsellor after clearing the remaining fees.",
+    "short_answer": "Book sets are given by the counsellor after clearing remaining fees."
+  },
+  {
+    "id": "student_updates",
+    "category": "process",
+    "keywords": [
+      "updates",
+      "notifications",
+      "messages",
+      "sms",
+      "inform",
+      "whatsapp",
+      "notify"
+    ],
+    "text": "Students receive regular updates and notifications via messages after registration.",
+    "short_answer": "Students get regular updates and notifications via messages after registration."
+  },
+  {
+    "id": "hallticket_download",
+    "category": "process",
+    "keywords": [
+      "hall ticket",
+      "hallticket",
+      "download",
+      "admit card",
+      "website",
+      "link",
+      "get ticket"
+    ],
+    "text": "Students can download their hall ticket from the official website: https://dnyangangaeducation.com/hallticket",
+    "short_answer": "Download hall ticket at: https://dnyangangaeducation.com/hallticket"
+  },
+  {
+    "id": "pre_exam_activities",
+    "category": "process",
+    "keywords": [
+      "guest lecture",
+      "seminar",
+      "career guidance",
+      "before exam",
+      "preparation",
+      "event"
+    ],
+    "text": "Guest lectures and career guidance seminars are conducted before the exams to help students prepare.",
+    "short_answer": "Guest lectures and career guidance seminars are held before exams."
+  },
+  {
+    "id": "exam_participation",
+    "category": "process",
+    "keywords": [
+      "appear",
+      "visit",
+      "exam day",
+      "timetable",
+      "give exam",
+      "attend",
+      "center"
+    ],
+    "text": "Students must visit their selected exam center and appear for the exam as per the provided timetable.",
+    "short_answer": "Visit your selected exam center and appear as per the timetable."
+  },
+  {
+    "id": "result_download",
+    "category": "process",
+    "keywords": [
+      "result",
+      "marks",
+      "score",
+      "download",
+      "website",
+      "check result",
+      "link"
+    ],
+    "text": "Students can download their exam results from the official website: https://dnyangangaeducation.com/result",
+    "short_answer": "Download results at: https://dnyangangaeducation.com/result"
+  },
+  {
+    "id": "scholarship_info",
+    "category": "scholarship",
+    "keywords": [
+      "scholarship",
+      "top",
+      "eligible",
+      "merit",
+      "reward",
+      "financial",
+      "opportunity",
+      "after result"
+    ],
+    "text": "Top-performing and eligible students receive updates regarding scholarship opportunities after results.",
+    "short_answer": "Top-performing students receive scholarship opportunity updates after results."
+  }
+]
